@@ -13,4 +13,4 @@
 jest.config.js
 node_modules
 src
-tests
+tsconfig.json
