@@ -17,3 +17,4 @@ example
 webpack.config.js
 tsconfig.json
 tsconfig.build.json
+CONTRIBUTING.md
