@@ -1,0 +1,103 @@
+<!doctype html>
+<html>
+    <head>
+        <title>Vanila example @yandex/ymaps3-entity-tile-loader</title>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
+        <script src="https://api-maps.yandex.ru/v3/?apikey=%APIKEY%&lang=en_US"></script>
+        <script
+            src="https://cdnjs.cloudflare.com/ajax/libs/Turf.js/6.5.0/turf.min.js"
+            integrity="sha512-Q7HOppxoH0L2M7hreVoFCtUZimR2YaY0fBewIYzkCgmNtgOOZ5IgMNYxHgfps0qrO1ef5m7L1FeHrhXlq1I9HA=="
+            crossorigin="anonymous"
+            referrerpolicy="no-referrer"
+        ></script>
+        <script src="common.js"></script>
+        <script>
+            window.map = null;
+
+            main();
+            async function main() {
+                await ymaps3.ready;
+                const {
+                    YMap,
+                    YMapDefaultSchemeLayer,
+                    YMapDefaultFeaturesLayer,
+                    YMapControlButton,
+                    YMapControls,
+                    YMapFeature,
+                    YMapMarker
+                } = ymaps3;
+
+                const {YMapZoomControl} = await ymaps3.import('@yandex/ymaps3-controls@0.0.1');
+                const {YMapEntityTileLoader} = await ymaps3.import('@yandex/ymaps3-entity-tile-loader');
+
+                map = new YMap(document.getElementById('app'), {location: LOCATION, zoomRange: ZOOM_RANGE});
+
+                let total = 0;
+                const totalButton = new YMapControlButton({text: '...'});
+                map.addChild(new YMapControls({position: 'top'}, [totalButton]));
+
+                map.addChild(
+                    new YMapEntityTileLoader({
+                        tileSize: TILE_SIZE, // World is 256x256 pixels on 0 zoom in 3.0.
+                        getFeatureId: (feature) => feature.id,
+                        fetchTile: fetchTestTile,
+
+                        entity: (feature) =>
+                            new YMapFeature({
+                                id: feature.id.toString(),
+                                geometry: feature.geometry,
+                                properties: feature.properties
+                            }),
+                        onFeatureAdd: (feature) => {
+                            console.log(JSON.stringify(feature));
+                            total += feature.properties.area_sqkm;
+                            totalButton.update({text: `urban area in loaded tiles: ${total.toFixed(2)} km2`});
+                        },
+                        onFeatureRemove: (feature) => {
+                            total -= feature.properties.area_sqkm;
+                            totalButton.update({text: `urban area in loaded tiles: ${total.toFixed(2)} km2`});
+                        }
+                    })
+                );
+
+                const markerElement = document.createElement('div');
+                markerElement.classList.add('circle');
+
+                map.addChild(
+                    new YMapEntityTileLoader({
+                        /**
+                         * By default, when changing tiles, old points are immediately deleted.
+                         * But the same points may appear in the new tile, then there was no point in deleting them.
+                         * Set the delay for applying deletion operations
+                         */
+                        delayExecution: 500,
+                        tileSize: TILE_SIZE, // World is 256x256 pixels on 0 zoom in Yandex
+                        getFeatureId: (feature) => feature.properties.OBJECTID_1,
+                        fetchTile: fetchRealRemoteTile,
+
+                        entity: (feature) => {
+                            const elm = markerElement.cloneNode(true);
+                            elm.title = `${feature.properties.name ?? ''} ${feature.properties.admin} `;
+
+                            return new YMapMarker(
+                                {id: feature.properties.OBJECTID_1.toString(), coordinates: feature.geometry.coordinates},
+                                elm
+                            );
+                        }
+                    })
+                );
+
+                map.addChild(new YMapDefaultSchemeLayer());
+                map.addChild(new YMapDefaultFeaturesLayer());
+
+                map.addChild(new YMapControls({position: 'right'}).addChild(new YMapZoomControl({})));
+            }
+        </script>
+
+        <link rel="stylesheet" href="common.css" />
+    </head>
+    <body>
+        <div id="app"></div>
+    </body>
+</html>
