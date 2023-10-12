@@ -31,8 +31,8 @@ jobs:
 
     - name: Test
       run: |
-        npm test
+        REFERRER="http://yandex.localhost/" APIKEY=${{ secrets.APIKEY }} npm test
 
     - name: Publish
       run: |
-        NPM_TOKEN=${{ secrets.NPM_TOKEN }} npm publish ./ --access public
+        REFERRER="http://yandex.localhost/" APIKEY=${{ secrets.APIKEY }} NPM_TOKEN=${{ secrets.NPM_TOKEN }} npm publish ./ --access public

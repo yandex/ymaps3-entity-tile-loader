@@ -20,4 +20,4 @@ jobs:
       - name: Run Tests
         run: |
           npm ci
-          npm test
+          REFERRER="http://yandex.localhost/" APIKEY=${{ secrets.APIKEY }} npm test
