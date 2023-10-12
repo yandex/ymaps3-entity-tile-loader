@@ -88,10 +88,10 @@
 
                             <YMapEntityTileLoader
                                 tileSize={TILE_SIZE}
-                                getFeatureId={useCallback((feature) => feature.properties.OBJECTID_1, [])}
+                                getFeatureId={useCallback((feature) => feature.id, [])}
                                 fetchTile={fetchRealRemoteTile}
                                 entity={useCallback((feature) => {
-                                    return (<YMapMarker id={feature.properties.OBJECTID_1.toString()} coordinates={feature.geometry.coordinates}>
+                                    return (<YMapMarker id={feature.id.toString()} coordinates={feature.geometry.coordinates}>
                                         <div className="circle" title={`${feature.properties.name || ''} ${feature.properties.admin} `}></div>
                                     </YMapMarker>)
                                 }, [])}

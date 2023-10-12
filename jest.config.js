@@ -1,3 +1,3 @@
 module.exports = {
-    ...require('@mappable-world/mappable-cli/jest.config')
+    ...require('@yandex/ymaps3-cli/jest.config')
 }

@@ -35,5 +35,4 @@ jobs:
 
     - name: Publish
       run: |
-        npm uninstall @mappable-world/mappable-cli
         NPM_TOKEN=${{ secrets.NPM_TOKEN }} npm publish ./ --access public

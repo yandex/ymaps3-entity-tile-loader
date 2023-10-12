@@ -1,8 +1,8 @@
 {
-    "extends": ["@mappable-world/mappable-cli"],
+    "extends": ["@yandex/ymaps3-cli"],
     "compilerOptions": {
         "typeRoots": ["./node_modules/@types", "./node_modules/@yandex"],
         "allowSyntheticDefaultImports": true
     },
-    "include": ["./src", "./node_modules/@mappable-world/mappable-cli/index.d.ts"]
+    "include": ["./src", "./node_modules/@yandex/ymaps3-cli/index.d.ts"]
 }

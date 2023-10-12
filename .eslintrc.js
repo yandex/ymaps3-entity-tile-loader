@@ -1,5 +1,5 @@
 module.exports = {
-    extends: ['./node_modules/@mappable-world/mappable-cli/.eslintrc.js'],
+    extends: ['./node_modules/@yandex/ymaps3-cli/.eslintrc.js'],
     "overrides": [
         {
             "files": ["example/common.js"],
