@@ -22,54 +22,48 @@ The package is located in the `dist` folder:
 
 to use Yandex JS Module you need to add your module loading handler to JS API
 
-Recommended use `YMapEntityTileLoader` as usual npm package:
+Recommended use `@yandex/ymaps3-entity-tile-loader` as usual npm package.
+
+### Usage with npm
+
+Install `@yandex/ymaps3-entity-tile-loader` package from npm:
 
 ```sh
-npm i @yandex/ymaps3-entity-tile-loader
+npm install @yandex/ymaps3-entity-tile-loader
 ```
 
-and dynamic import
+The JS API is loaded dynamically, so the package must be used after the main JS API has loaded:
 
 ```js
-const {YMapEntityTileLoader} = await import('@yandex/ymaps3-entity-tile-loader/dist/esm/index');
+await ymaps3.ready; // waiting for the main JS API to load.
+
+// ...
+
+const {YMapEntityTileLoader} = await import('@yandex/ymaps3-entity-tile-loader');
 ```
 
-But you can use CDN:
+### Usage without npm
 
-### Development
+You can use CDN with module loading handler in JS API on your page.
+
+By default `ymaps3.import` can load self modules.
+Just use `ymaps3.registerCdn` and `ymaps3.import`:
 
 ```js
-ymaps3.import.loaders.unshift(async (pkg) => {
-  if (!pkg.startsWith('@yandex/ymaps3-entity-tile-loader')) {
-    return;
-  }
+// register in `ymaps3.import` which CDN to take the package from
+ymaps3.import.registerCdn('https://cdn.jsdelivr.net/npm/{package}', '@yandex/ymaps3-entity-tile-loader@latest');
 
-  await ymaps3.import.script(`./node_modules/@yandex/ymaps3-entity-tile-loader/dist/index.js`);
+// ...
 
-  return window[`${pkg}`];
-});
+// import package from CDN
+const {YMapEntityTileLoader} = await ymaps3.import('@yandex/ymaps3-entity-tile-loader');
 ```
 
-### Production
-
-```js
-ymaps3.import.loaders.unshift(async (pkg) => {
-  if (!pkg.includes('@yandex/ymaps3-entity-tile-loader')) {
-    return;
-  }
-
-  // You can use another CDN
-  await ymaps3.import.script(`https://unpkg.com/${pkg}/dist/index.js`);
-
-  return window[`${pkg}`];
-});
-```
-
-and in your final code just use `ymaps3.import`
+## Working with the package
 
 ```js
 const {YMapFeature, YMapDefaultFeaturesLayer} = ymaps3;
-const {YMapEntityTileLoader} = await ymaps3.import('@yandex/ymaps3-entity-tile-loader@1.0.0');
+const {YMapEntityTileLoader} = await ymaps3.import('@yandex/ymaps3-entity-tile-loader');
 
 map.addChild(new YMapDefaultFeaturesLayer());
 
