@@ -25,7 +25,7 @@
     "@types/react-dom": "18.2.6",
     "@typescript-eslint/eslint-plugin": "6.0.0",
     "@typescript-eslint/parser": "6.0.0",
-    "@yandex/ymaps3-cli": "^0.0.15",
+    "@yandex/ymaps3-cli": "^0.0.25",
     "@yandex/ymaps3-types": "^0.0.27",
     "cross-fetch": "4.0.0",
     "css-loader": "6.8.1",
