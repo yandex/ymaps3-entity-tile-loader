@@ -12,6 +12,8 @@ The data is loaded tile-by-tile, so you don't have to load all the data at once.
 [![npm version](https://badge.fury.io/js/@yandex%2Fymaps3-entity-tile-loader.svg)](https://badge.fury.io/js/@yandex%2Fymaps3-entity-tile-loader.svg)
 [![npm](https://img.shields.io/npm/dm/@yandex/ymaps3-entity-tile-loader.svg)](https://www.npmjs.com/package/@yandex/ymaps3-entity-tile-loader)
 
+Use [GitHub Issues](https://github.com/yandex/ymaps3-entity-tile-loader/issues) to report bugs.
+
 ## How use
 
 The package is located in the `dist` folder:

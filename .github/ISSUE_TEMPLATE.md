@@ -1,18 +1,11 @@
-<!-- BUGS: Please use this template -->
-<!-- QUESTIONS: This is not a general support forum! Ask Qs at http://stackoverflow.com/questions/tagged/@yandex/ymaps3-entity-tile-loader -->
+## Problem
 
-**@yandex/ymaps3-entity-tile-loader Version:**  xxxxx
+Describe the behavior you expected and what happened.
 
-**Browser:**  <!-- Chrome/IE/Safary/FF -->
-**OS:**  <!-- Windows/Mac/Linux -->
-**Is React App:**  <!-- True/False -->
+## Reproduction
 
-**Code**
+Include a minimal example and steps to reproduce the problem.
 
-```js
-// A *self-contained* demonstration of the problem follows...
-```
-
-**Expected behavior:**
-
-**Actual behavior:**
+- Package version:
+- Browser and OS:
+- Framework, if applicable:
