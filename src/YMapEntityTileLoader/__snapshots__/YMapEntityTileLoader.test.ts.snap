@@ -1,0 +1,409 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`YMap smoke test Move map should load and render another features 1`] = `
+{
+  "attributes": {
+    "class": "ymaps3--map-container",
+  },
+  "children": [
+    {
+      "attributes": {
+        "class": "ymaps3--map",
+        "style": "width: 643px; height: 856px;",
+      },
+      "children": [
+        {
+          "attributes": {
+            "class": "ymaps3--main-engine-container",
+          },
+          "children": [
+            {
+              "attributes": {},
+              "children": [
+                {
+                  "attributes": {
+                    "class": "ymaps3--layer ymaps3--tile-layer",
+                    "style": "opacity: 1; perspective: 1597.3177456394797px;",
+                  },
+                  "children": [
+                    {
+                      "attributes": {
+                        "class": "ymaps3--tile-layer__container",
+                        "data-z": "8",
+                        "style": "transform: rotateX(0.00000rad) translate3d(0px, 0px, 798.6588728197398px) rotateZ(0.00000rad) translate3d(-461px, -286px, 0px); z-index: -1;",
+                      },
+                      "nodeName": "ymaps3",
+                    },
+                    {
+                      "attributes": {
+                        "class": "ymaps3--tile-layer__container",
+                        "data-z": "9",
+                        "style": "transform: rotateX(0.00000rad) translate3d(0px, 0px, 0px) rotateZ(0.00000rad) translate3d(0px, 0px, 0px); z-index: 9;",
+                      },
+                      "nodeName": "ymaps3",
+                    },
+                  ],
+                  "nodeName": "ymaps3",
+                },
+              ],
+              "nodeName": "ymaps3",
+            },
+          ],
+          "nodeName": "ymaps3",
+        },
+        {
+          "attributes": {
+            "class": "ymaps3--top-engine-container",
+          },
+          "children": [
+            {
+              "attributes": {},
+              "children": [
+                {
+                  "attributes": {
+                    "class": "ymaps3--layer ymaps3--graphics-layer",
+                    "style": "opacity: 1; perspective: 1597.3177456394797px;",
+                  },
+                  "children": [
+                    {
+                      "attributes": {
+                        "height": "1712",
+                        "style": "transform: translate3d(-321.5px, -428px, 0px) rotateX(0rad) rotateZ(0rad) translate3d(0px, 0px, 0px) scale(1); will-change: transform;",
+                        "viewBox": "0 0 1286 1712",
+                        "width": "1286",
+                        "xlink": "http://www.w3.org/1999/xlink",
+                      },
+                      "children": [
+                        {
+                          "attributes": {
+                            "opacity": "1",
+                            "transform": "translate(643, 856)",
+                          },
+                          "children": [
+                            {
+                              "attributes": {
+                                "fill": "rgb(0,102,255)",
+                                "fill-opacity": "0.6",
+                                "fill-rule": "evenodd",
+                                "id": "ymaps3--feature-1-1434",
+                                "stroke-dasharray": "",
+                                "stroke-linecap": "round",
+                                "stroke-linejoin": "round",
+                                "stroke-width": "1.000",
+                                "style": "cursor: inherit;",
+                              },
+                              "children": [
+                                {
+                                  "attributes": {
+                                    "d": "M-443.88085986618535,-313.87468656467536 L-395.2633783845231,-259.92175146279624 L-354.04011912508577,-200.00720016482956 L-363.5980450510542,-194.84922572146752 L-379.195526532596,-211.78126770537347 L-419.32752653275384,-269.60472179241333 L-453.60811912547797,-298.284770796301 L-461.7361191255186,-309.82515328178124 L-462.43226727367437,-320.41219532263494 L-453.4387857921538,-330.91924638667115 L-443.88085986618535,-313.87468656467536 Z",
+                                    "data-feature-id": "1434",
+                                    "stroke": "rgb(0,102,255)",
+                                    "stroke-opacity": "1",
+                                  },
+                                  "nodeName": "path",
+                                },
+                              ],
+                              "nodeName": "g",
+                            },
+                          ],
+                          "nodeName": "g",
+                        },
+                      ],
+                      "nodeName": "svg",
+                    },
+                  ],
+                  "nodeName": "ymaps3",
+                },
+                {
+                  "attributes": {
+                    "class": "ymaps3--layer ymaps3--marker-layer",
+                    "style": "opacity: 1; transform-origin: 321.5px 428px;",
+                  },
+                  "nodeName": "ymaps3",
+                },
+              ],
+              "nodeName": "ymaps3",
+            },
+          ],
+          "nodeName": "ymaps3",
+        },
+      ],
+      "nodeName": "ymaps3",
+    },
+    {
+      "attributes": {
+        "class": "ymaps3--map-copyrights ymaps3--map-copyrights_bottom ymaps3--map-copyrights_right",
+      },
+      "children": [
+        {
+          "attributes": {
+            "class": "ymaps3--map-copyrights__container",
+          },
+          "children": [
+            {
+              "attributes": {
+                "class": "ymaps3--map-copyrights__text",
+                "title": "",
+              },
+              "nodeName": "ymaps3",
+            },
+            {
+              "attributes": {
+                "class": "ymaps3--map-copyrights__user-agreements",
+                "href": "https://yandex.com/legal/maps_termsofuse/?lang=en_US",
+                "target": "_blank",
+              },
+              "children": [
+                "User Agreement",
+              ],
+              "nodeName": "a",
+            },
+          ],
+          "nodeName": "ymaps3",
+        },
+        {
+          "attributes": {
+            "class": "ymaps3--map-copyrights__logo ymaps3--icon-logo-en-black",
+            "href": "https://yandex.ru/maps/?from=api-maps&utm_source=jsapi&ll=55.326656726818264%2C25.11999633095014&origin=jsapi_3&z=8&l=map",
+          },
+          "nodeName": "a",
+        },
+        {
+          "attributes": {
+            "class": "ymaps3--map-copyrights__scale",
+            "style": "bottom: 36px;",
+          },
+          "nodeName": "ymaps3",
+        },
+      ],
+      "nodeName": "ymaps3",
+    },
+  ],
+  "nodeName": "ymaps3",
+}
+`;
+
+exports[`YMap smoke test should add several polygons on map 1`] = `
+{
+  "attributes": {
+    "class": "ymaps3--map-container",
+  },
+  "children": [
+    {
+      "attributes": {
+        "class": "ymaps3--map",
+        "style": "width: 643px; height: 856px;",
+      },
+      "children": [
+        {
+          "attributes": {
+            "class": "ymaps3--main-engine-container",
+          },
+          "children": [
+            {
+              "attributes": {},
+              "children": [
+                {
+                  "attributes": {
+                    "class": "ymaps3--layer ymaps3--tile-layer",
+                    "style": "opacity: 1; perspective: 1597.3177456394797px;",
+                  },
+                  "children": [
+                    {
+                      "attributes": {
+                        "class": "ymaps3--tile-layer__container",
+                        "data-z": "8",
+                        "style": "transform: rotateX(0.00000rad) translate3d(0px, 0px, 0px) rotateZ(0.00000rad) translate3d(0px, 0px, 0px); z-index: 8;",
+                      },
+                      "nodeName": "ymaps3",
+                    },
+                  ],
+                  "nodeName": "ymaps3",
+                },
+              ],
+              "nodeName": "ymaps3",
+            },
+          ],
+          "nodeName": "ymaps3",
+        },
+        {
+          "attributes": {
+            "class": "ymaps3--top-engine-container",
+          },
+          "children": [
+            {
+              "attributes": {},
+              "children": [
+                {
+                  "attributes": {
+                    "class": "ymaps3--layer ymaps3--graphics-layer",
+                    "style": "opacity: 1; perspective: 1597.3177456394797px;",
+                  },
+                  "children": [
+                    {
+                      "attributes": {
+                        "height": "1712",
+                        "style": "transform: translate3d(-321.5px, -428px, 0px) rotateX(0rad) rotateZ(0rad) translate3d(0px, 0px, 0px) scale(1); will-change: transform;",
+                        "viewBox": "0 0 1286 1712",
+                        "width": "1286",
+                        "xlink": "http://www.w3.org/1999/xlink",
+                      },
+                      "children": [
+                        {
+                          "attributes": {
+                            "opacity": "1",
+                            "transform": "translate(643, 856)",
+                          },
+                          "children": [
+                            {
+                              "attributes": {
+                                "fill": "rgb(0,102,255)",
+                                "fill-opacity": "0.6",
+                                "fill-rule": "evenodd",
+                                "id": "ymaps3--feature-0-1437",
+                                "stroke-dasharray": "",
+                                "stroke-linecap": "round",
+                                "stroke-linejoin": "round",
+                                "stroke-width": "1.000",
+                                "style": "cursor: inherit;",
+                              },
+                              "children": [
+                                {
+                                  "attributes": {
+                                    "d": "M486.0097416862991,275.50039357134665 L508.5875194641703,279.04098979063565 L537.2142602050153,293.1576170218359 L537.0261120568757,298.8449655667391 L514.862260204929,305.17410148161434 L500.98633427894674,292.6265971438843 L489.98907501965004,290.7577279421348 L482.49137131591124,285.0992249943847 L486.0097416862991,275.50039357134665 Z",
+                                    "data-feature-id": "1437",
+                                    "stroke": "rgb(0,102,255)",
+                                    "stroke-opacity": "1",
+                                  },
+                                  "nodeName": "path",
+                                },
+                              ],
+                              "nodeName": "g",
+                            },
+                            {
+                              "attributes": {
+                                "fill": "rgb(0,102,255)",
+                                "fill-opacity": "0.6",
+                                "fill-rule": "evenodd",
+                                "id": "ymaps3--feature-0-1429",
+                                "stroke-dasharray": "",
+                                "stroke-linecap": "round",
+                                "stroke-linejoin": "round",
+                                "stroke-width": "1.000",
+                                "style": "cursor: inherit;",
+                              },
+                              "children": [
+                                {
+                                  "attributes": {
+                                    "d": "M111.87714909220813,-135.14754829247613 L127.17359353671782,-159.69506935092795 L131.19996390710003,-172.02528884730054 L138.660037981208,-157.80708876191056 L133.71174168488506,-139.80347589198936 L125.61196390707482,-130.64318964879203 L115.02863057370996,-125.21520286252417 L98.932556499567,-125.03861946006873 L111.87714909220813,-135.14754829247613 Z",
+                                    "data-feature-id": "1429",
+                                    "stroke": "rgb(0,102,255)",
+                                    "stroke-opacity": "1",
+                                  },
+                                  "nodeName": "path",
+                                },
+                              ],
+                              "nodeName": "g",
+                            },
+                            {
+                              "attributes": {
+                                "fill": "rgb(0,102,255)",
+                                "fill-opacity": "0.6",
+                                "fill-rule": "evenodd",
+                                "id": "ymaps3--feature-0-1436",
+                                "stroke-dasharray": "",
+                                "stroke-linecap": "round",
+                                "stroke-linejoin": "round",
+                                "stroke-width": "1.000",
+                                "style": "cursor: inherit;",
+                              },
+                              "children": [
+                                {
+                                  "attributes": {
+                                    "d": "M355.2467787228161,241.74035556719537 L432.3216676120064,265.5197010081065 L436.1222602046182,274.7697331296513 L420.3272231675146,278.16227296949 L403.8830750193083,277.56452387110403 L385.3881120562655,259.9782918979836 L357.64566761170863,252.44126227697052 L355.2467787228161,241.74035556719537 Z",
+                                    "data-feature-id": "1436",
+                                    "stroke": "rgb(0,102,255)",
+                                    "stroke-opacity": "1",
+                                  },
+                                  "nodeName": "path",
+                                },
+                              ],
+                              "nodeName": "g",
+                            },
+                          ],
+                          "nodeName": "g",
+                        },
+                      ],
+                      "nodeName": "svg",
+                    },
+                  ],
+                  "nodeName": "ymaps3",
+                },
+                {
+                  "attributes": {
+                    "class": "ymaps3--layer ymaps3--marker-layer",
+                    "style": "opacity: 1; transform-origin: 321.5px 428px;",
+                  },
+                  "nodeName": "ymaps3",
+                },
+              ],
+              "nodeName": "ymaps3",
+            },
+          ],
+          "nodeName": "ymaps3",
+        },
+      ],
+      "nodeName": "ymaps3",
+    },
+    {
+      "attributes": {
+        "class": "ymaps3--map-copyrights ymaps3--map-copyrights_bottom ymaps3--map-copyrights_right",
+      },
+      "children": [
+        {
+          "attributes": {
+            "class": "ymaps3--map-copyrights__container",
+          },
+          "children": [
+            {
+              "attributes": {
+                "class": "ymaps3--map-copyrights__text",
+                "title": "",
+              },
+              "nodeName": "ymaps3",
+            },
+            {
+              "attributes": {
+                "class": "ymaps3--map-copyrights__user-agreements",
+                "href": "https://yandex.com/legal/maps_termsofuse/?lang=en_US",
+                "target": "_blank",
+              },
+              "children": [
+                "User Agreement",
+              ],
+              "nodeName": "a",
+            },
+          ],
+          "nodeName": "ymaps3",
+        },
+        {
+          "attributes": {
+            "class": "ymaps3--map-copyrights__logo ymaps3--icon-logo-en-black",
+            "href": "https://yandex.ru/maps/?from=api-maps&utm_source=jsapi&ll=55.326656726818264%2C25.11999633095014&origin=jsapi_3&z=8&l=map",
+          },
+          "nodeName": "a",
+        },
+        {
+          "attributes": {
+            "class": "ymaps3--map-copyrights__scale",
+            "style": "bottom: 36px;",
+          },
+          "nodeName": "ymaps3",
+        },
+      ],
+      "nodeName": "ymaps3",
+    },
+  ],
+  "nodeName": "ymaps3",
+}
+`;
